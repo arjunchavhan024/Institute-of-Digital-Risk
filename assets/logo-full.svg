@@ -1,0 +1,15 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon -->
+  <g transform="translate(10, 10) scale(0.8)">
+    <path d="M50 20L80 35L50 50L20 35L50 20Z" fill="#FF6A00"/>
+    <path d="M50 50L80 35V65L50 80V50Z" fill="#E65E00"/>
+    <path d="M20 35V65L50 80V50L20 35Z" fill="#111111"/>
+    <path d="M50 20L80 35L50 50L20 35L50 20Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M50 50L80 35V65L50 80V50Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M20 35V65L50 80V50L20 35Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="100" y="45" fill="#111111" font-family="Arial, sans-serif" font-weight="bold" font-size="24">Institute of</text>
+  <text x="100" y="75" fill="#111111" font-family="Arial, sans-serif" font-weight="bold" font-size="24">Digital Risk</text>
+</svg>
